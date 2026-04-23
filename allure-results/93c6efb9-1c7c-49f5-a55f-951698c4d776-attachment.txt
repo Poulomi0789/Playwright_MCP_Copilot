@@ -1,0 +1,30 @@
+
+📍 Sending GET request to: https://jsonplaceholder.typicode.com/posts/1
+
+✅ Response Status: 200
+
+📦 Response Body:
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+🔍 Validating response contains required fields...
+✅ All required fields are present
+
+🎯 Validating id equals 1...
+✅ ID validation passed: 1
+
+📋 Validating response schema...
+✅ Schema validation passed
+
+✨ Test Summary:
+   - Status Code: 200
+   - User ID: 1
+   - Post ID: 1
+   - Title: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+   - Body Length: 158 characters
+
+

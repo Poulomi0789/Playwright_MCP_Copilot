@@ -1,0 +1,10 @@
+
+🌐 Full API Validation Test
+
+📑 Response Headers:
+   - Content-Type: application/json; charset=utf-8
+
+✅ All validations passed!
+   User ID: 1
+   Post ID: 1
+   Title: "sunt aut facere repellat provident occaecati excepturi optio reprehenderit"

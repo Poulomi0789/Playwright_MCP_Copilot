@@ -1,0 +1,4 @@
+
+✔️ JSON Validity Test
+✅ Valid JSON response
+✅ Response is a valid, non-empty JSON object

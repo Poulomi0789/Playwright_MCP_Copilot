@@ -1,0 +1,35 @@
+# 🧪 Playwright Test Context for Copilot (JS + MCP)
+
+## 🎯 Objective
+Convert plain English test cases into executable Playwright tests using JavaScript.
+
+## 🧰 Tech Stack
+- Playwright with JavaScript
+- Test Runner: @playwright/test
+- Pattern: Page Object Model (POM)
+- Assertions: expect
+
+## 📁 Project Structure
+- tests/
+  - *.spec.js (test files)
+- pages/
+  - *.page.js (page objects)
+- utils/
+  - testData.js
+  - helpers.js
+
+## 🧾 Test Case Input Format (Plain English)
+Copilot should expect test cases in this format:
+
+Test Case: <Title>  
+Steps:
+1. Navigate to "<URL>"
+2. Click on "<element>"
+3. Enter "<value>" into "<field>"
+4. Verify "<expected result>"
+
+## 🧠 Conversion Rules for Copilot
+
+1. Always use:
+   ```js
+   import { test, expect } from '@playwright/test';
